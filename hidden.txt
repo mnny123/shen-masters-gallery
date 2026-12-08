@@ -2431,3 +2431,10 @@ Docs/Screens/MapConversion_20261208/YorkhavenMerge/before/09_square_player_heigh
 Docs/Screens/MapConversion_20261208/YorkhavenMerge/before/10_oldquarter_aerial.png
 Docs/Screens/MapConversion_20261208/YorkhavenMerge/before/11_hill_aerial.png
 Docs/Screens/MapConversion_20261208/YorkhavenMerge/before/12_auction_aerial.png
+Docs/Screens/Arenas/TrainingRing/TrainingRing_01.jpg
+Docs/Screens/Arenas/TrainingRing/TrainingRing_02.jpg
+Docs/Screens/Arenas/TrainingRing/TrainingRing_03.jpg
+Docs/Screens/Arenas/TrainingRing/TrainingRing_04.jpg
+Docs/Screens/Arenas/TrainingRing/TrainingRing_05.jpg
+Docs/Screens/Arenas/TrainingRing/TrainingRing_06.jpg
+Docs/Screens/Arenas/TrainingRing/TrainingRing_07.jpg
