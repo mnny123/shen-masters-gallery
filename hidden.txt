@@ -2438,3 +2438,15 @@ Docs/Screens/Arenas/TrainingRing/TrainingRing_04.jpg
 Docs/Screens/Arenas/TrainingRing/TrainingRing_05.jpg
 Docs/Screens/Arenas/TrainingRing/TrainingRing_06.jpg
 Docs/Screens/Arenas/TrainingRing/TrainingRing_07.jpg
+Docs/Screens/Arenas/MireClearing/MireClearing_player.jpg
+Docs/Screens/Arenas/MireClearing/MireClearing_r1_player.jpg
+Docs/Screens/Arenas/MireClearing/MireClearing_r2_player.jpg
+Docs/Screens/Arenas/MireClearing/MireClearing_throne.jpg
+Docs/Screens/Arenas/MireClearing/MireClearing_r1_throne.jpg
+Docs/Screens/Arenas/MireClearing/MireClearing_r2_throne.jpg
+Docs/Screens/Arenas/MireClearing/MireClearing_overview.jpg
+Docs/Screens/Arenas/MireClearing/MireClearing_r1_overview.jpg
+Docs/Screens/Arenas/MireClearing/MireClearing_r2_overview.jpg
+Docs/Screens/Arenas/MireClearing/MireClearing_boardwalk.jpg
+Docs/Screens/Arenas/MireClearing/MireClearing_r1_boardwalk.jpg
+Docs/Screens/Arenas/MireClearing/MireClearing_r2_boardwalk.jpg
