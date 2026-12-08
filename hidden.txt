@@ -2419,3 +2419,15 @@ Docs/Mockups/Arenas/Concept_Overview.png
 Docs/Mockups/Arenas/Concept_SkyColosseum.png
 Docs/Mockups/Arenas/Concept_TrainingRing.png
 Docs/Mockups/Arenas/Concept_WreckPit.png
+Docs/Screens/MapConversion_20261208/YorkhavenMerge/before/01_overview_north.png
+Docs/Screens/MapConversion_20261208/YorkhavenMerge/before/02_overview_sea.png
+Docs/Screens/MapConversion_20261208/YorkhavenMerge/before/03_harbour_square.png
+Docs/Screens/MapConversion_20261208/YorkhavenMerge/before/04_harbour.png
+Docs/Screens/MapConversion_20261208/YorkhavenMerge/before/05_oldquarter_street.png
+Docs/Screens/MapConversion_20261208/YorkhavenMerge/before/06_hill_street.png
+Docs/Screens/MapConversion_20261208/YorkhavenMerge/before/07_auction_street.png
+Docs/Screens/MapConversion_20261208/YorkhavenMerge/before/08_downtown_aerial.png
+Docs/Screens/MapConversion_20261208/YorkhavenMerge/before/09_square_player_height.png
+Docs/Screens/MapConversion_20261208/YorkhavenMerge/before/10_oldquarter_aerial.png
+Docs/Screens/MapConversion_20261208/YorkhavenMerge/before/11_hill_aerial.png
+Docs/Screens/MapConversion_20261208/YorkhavenMerge/before/12_auction_aerial.png
