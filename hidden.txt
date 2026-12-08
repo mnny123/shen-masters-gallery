@@ -2413,3 +2413,9 @@ Docs/Screens/Recheck_2026-11-26/ExamAreas/94_ZevarCamp_player_height_SE.png
 Docs/Screens/Recheck_2026-11-26/ExamAreas/95_ZevarCamp_player_height_SW.png
 Docs/Screens/Recheck_2026-11-26/ExamAreas/96_ZevarCamp_player_height_NW.png
 Docs/Screens/Recheck_2026-11-26/ExamAreas/97_ZevarCamp_player_height_from_centre.png
+Docs/Mockups/Arenas/Concept_GildedRing.png
+Docs/Mockups/Arenas/Concept_HiveRing.png
+Docs/Mockups/Arenas/Concept_Overview.png
+Docs/Mockups/Arenas/Concept_SkyColosseum.png
+Docs/Mockups/Arenas/Concept_TrainingRing.png
+Docs/Mockups/Arenas/Concept_WreckPit.png
