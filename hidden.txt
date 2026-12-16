@@ -2989,3 +2989,6 @@ Docs/Screens/Maps/Narwhal_M2/Round3_scored/05_square_top.jpg
 Docs/Screens/Maps/Narwhal_M2/Round3_scored/26_yard_top.jpg
 Docs/Screens/Maps/Narwhal_M2/Round3_scored/33_beach_nw_arch.jpg
 Docs/Screens/Maps/Narwhal_M2/Round3_scored/38_beach_boat.jpg
+Docs/Screens/HaskinHub_2026-12-16/before/camera_behind_pupil.jpg
+Docs/Screens/HaskinHub_2026-12-16/before/list_rows_stacked.jpg
+Docs/Screens/HaskinHub_2026-12-16/before/pupil_no_robe.jpg
